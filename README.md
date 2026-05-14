@@ -6,6 +6,12 @@ Built as a demonstration of the data engineering patterns I'd bring to Tebra's M
 
 ---
 
+## Related work
+
+At CVS Health I built a similar RAG pipeline in production — ingesting CVS/Aetna insurance service documentation into Vertex AI Vector Search and enabling real-time semantic search for customer service representatives. This project applies the same architecture to Tebra's clinical operations context.
+
+---
+
 ## Architecture
 
 ```
@@ -128,12 +134,6 @@ ChromaDB supports `where={"category": "Billing"}` filters — useful for role-ba
 **Connect to a real document store**
 Replace the JSON loader in `_load_kb()` with a connector to Snowflake, S3, or a document management system.
 
----
 
-## Related work
-
-At CVS Health I built a similar RAG pipeline in production — ingesting CVS/Aetna insurance service documentation into Vertex AI Vector Search and enabling real-time semantic search for customer service representatives. This project applies the same architecture to Tebra's clinical operations context.
-
----
 
 *Built by Chidvilas Tammireddy — Senior Data Engineer*

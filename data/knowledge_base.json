@@ -1,0 +1,74 @@
+[
+  {
+    "id": "kb-001",
+    "title": "New patient intake SOP",
+    "category": "Operations",
+    "content": "Patient intake begins with the front desk collecting demographic information including full legal name, date of birth, address, and contact details. Staff must verify insurance eligibility in real time via the Tebra eligibility check tool before the appointment. Co-pay amounts are communicated to the patient during booking confirmation. A new patient packet including medical history forms, HIPAA consent, and financial responsibility agreements must be completed at least 24 hours before the first visit. Incomplete intake packets trigger an automated reminder via the patient portal. If insurance cannot be verified, staff escalate to the billing team within one business day."
+  },
+  {
+    "id": "kb-002",
+    "title": "Insurance verification workflow",
+    "category": "Billing",
+    "content": "Insurance verification is performed for every appointment type. Staff access the eligibility tool from the scheduling module. Verification checks include: active coverage status, deductible remaining, co-pay and co-insurance amounts, referral requirements, and prior authorization flags. Results are saved to the patient record automatically. If a plan requires prior authorization for the scheduled procedure, staff must initiate the PA request at least 48 hours before the appointment. Failed verifications are logged and the billing coordinator is notified by automated alert. Patients are contacted by phone if coverage is inactive or if out-of-pocket costs exceed $200."
+  },
+  {
+    "id": "kb-003",
+    "title": "Billing dispute resolution policy",
+    "category": "Billing",
+    "content": "Patients with billing disputes should be directed to the billing department via the patient portal message system or by phone. Staff must not attempt to resolve billing disputes at the front desk. The billing team has a 5-business-day SLA to respond to all disputes. For disputes involving claims denied by insurance, the billing team will review the explanation of benefits, determine if an appeal is warranted, and file the appeal within 30 days of the denial date. Patients are kept informed via portal messages at each step. Disputes involving amounts over $500 require supervisor approval before any adjustment is made. All dispute resolutions are documented in the patient record."
+  },
+  {
+    "id": "kb-004",
+    "title": "Adding a new provider — setup checklist",
+    "category": "Administration",
+    "content": "To onboard a new provider in Tebra, the practice administrator must complete the following steps: (1) Create the provider profile in the admin panel including NPI number, specialty, and credentials. (2) Configure the provider availability schedule and appointment types. (3) Link the provider to the correct billing taxonomy codes for claims submission. (4) Set up the provider prescription preferences if e-prescribing is enabled. (5) Verify the provider appears correctly in the patient-facing booking portal. (6) Assign the provider to the appropriate care team and practice location. New provider setup typically takes 2 business days. Credentialing with insurance panels is a separate process managed by the credentialing coordinator."
+  },
+  {
+    "id": "kb-005",
+    "title": "Appointment reminder configuration",
+    "category": "Operations",
+    "content": "Appointment reminders are configured at the practice level under Settings > Communications. Practices can enable SMS, email, and patient portal push reminders. The default reminder schedule sends a first reminder 72 hours before the appointment and a second reminder 24 hours before. Staff can customize reminder timing, message content, and communication channel per appointment type. For high no-show risk patients flagged by the no-show risk score in the patient record, the system automatically adds an additional reminder at the 48-hour mark. Patients can confirm, cancel, or request to reschedule directly from the reminder message. Confirmation responses are recorded in the scheduling module in real time."
+  },
+  {
+    "id": "kb-006",
+    "title": "Patient portal message handling",
+    "category": "Communications",
+    "content": "All inbound patient portal messages must be acknowledged within one business day. Messages are routed to the appropriate staff member based on message category: clinical questions go to the care team, administrative questions to front desk, and billing questions to the billing department. Staff must not include diagnosis information or treatment recommendations in portal messages unless the provider has reviewed and approved the response. Urgent messages flagged by the patient are surfaced at the top of the message queue and must be reviewed within 2 hours. Message response templates are available in the communications library. All messages are stored in the patient record and are part of the permanent medical record."
+  },
+  {
+    "id": "kb-007",
+    "title": "Prescription and e-prescribing workflow",
+    "category": "Clinical",
+    "content": "Providers use the e-prescribing module integrated within the EHR to send prescriptions directly to the patient preferred pharmacy. Staff may assist by pulling up the patient medication history and flagging potential drug interactions for provider review, but only providers may approve and send prescriptions. Controlled substance prescriptions require two-factor authentication by the provider. Prescription refill requests from patients arrive via the patient portal and are routed to the provider task queue. Providers have a 48-hour SLA to respond to refill requests. Pharmacies may send electronic refill requests which also appear in the provider task queue."
+  },
+  {
+    "id": "kb-008",
+    "title": "No-show and cancellation policy",
+    "category": "Operations",
+    "content": "Patients who cancel with less than 24 hours notice or do not show for their appointment are recorded as a late cancel or no-show respectively. Practices may configure an automatic no-show fee up to $50 which is added to the patient balance. Three consecutive no-shows trigger a care gap alert visible to the care team. Staff may attempt to contact the patient by phone to reschedule. Chronic no-show patients defined as 3 or more no-shows in a 90-day period are flagged in the patient record and require care team review before future appointments are booked. No-show rates by provider and appointment type are available in the analytics dashboard."
+  },
+  {
+    "id": "kb-009",
+    "title": "HIPAA compliance and data access controls",
+    "category": "Compliance",
+    "content": "All staff accessing patient data must complete annual HIPAA training and sign a confidentiality agreement. Access to patient records is role-based: front desk staff may view scheduling and demographic data, clinical staff may access full medical records, and billing staff may access financial and claims data. Any access outside a staff member assigned patient panel must be documented with a clinical justification. Audit logs of all record access are retained for a minimum of 6 years. Suspected HIPAA violations must be reported to the Privacy Officer within 24 hours. Breach notifications to affected patients are required within 60 days of discovery under the HIPAA Breach Notification Rule."
+  },
+  {
+    "id": "kb-010",
+    "title": "Prior authorization process",
+    "category": "Billing",
+    "content": "Prior authorization is required for certain procedures, specialist referrals, imaging, and medications depending on the patient insurance plan. Staff must check the prior authorization requirements at the time of scheduling using the eligibility tool. Once a PA is required, the clinical staff prepares the supporting documentation including diagnosis codes, clinical notes, and procedure justification. The PA request is submitted electronically through the payer portal. Approval typically takes 3 to 5 business days. Expedited reviews for urgent cases can be requested and typically receive a response within 24 to 72 hours. If a PA is denied, the billing team initiates the appeals process within 10 business days."
+  },
+  {
+    "id": "kb-011",
+    "title": "Patient discharge and follow-up workflow",
+    "category": "Clinical",
+    "content": "At the conclusion of a visit, providers enter discharge instructions, follow-up orders, and referrals directly into the EHR. Discharge instructions are automatically sent to the patient portal within 15 minutes of the visit being marked complete. Follow-up appointments are scheduled before the patient leaves the practice whenever possible. Referral orders are transmitted electronically to the specialist practice. If a follow-up is not scheduled within 7 days, an automated task is created for the care coordinator to contact the patient. Patient satisfaction surveys are sent via SMS or email 24 hours after the visit. Survey responses are reviewed weekly by practice management."
+  },
+  {
+    "id": "kb-012",
+    "title": "Emergency and after-hours protocol",
+    "category": "Clinical",
+    "content": "For medical emergencies occurring at the practice, staff must call 911 immediately and notify the on-site provider. An automated incident report must be filed within 24 hours of any emergency event. After-hours patient calls are routed to the on-call provider via the answering service integrated with Tebra. Providers are notified by SMS for urgent after-hours requests. Non-urgent after-hours messages are queued for the next business day. Patients in crisis are directed to emergency services or the 988 Suicide and Crisis Lifeline. After-hours call logs are reviewed at the start of each business day by the care team lead."
+  }
+]
